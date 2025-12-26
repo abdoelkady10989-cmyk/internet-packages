@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar"
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إعلان باقات الإنترنت</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Tahoma;
+  background: #f4f6f8;
+  direction: rtl;
+}
+.header {
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+.container {
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.card h2 {
+  margin: 0;
+  color: #1565c0;
+}
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+.btn {
+  display: block;
+  text-align: center;
+  background: #25D366;
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 18px;
+  margin-top: 10px;
+}
+.note {
+  text-align: center;
+  color: #555;
+  margin-top: 20px;
+  font-size: 14px;
+}
+.footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+  color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>🔥 أفضل باقات إنترنت 🔥</h1>
+  <p>سرعات قوية • أسعار مميزة • تفعيل سريع</p>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>28 جيجا إنترنت</h2>
+    <div class="price">285 جنيه</div>
+    <a class="btn" href="https://wa.me/201148055677">اطلب الآن واتساب</a>
+  </div>
+
+  <div class="card">
+    <h2>35 جيجا إنترنت</h2>
+    <div class="price">320 جنيه</div>
+    <a class="btn" href="https://wa.me/201148055677">اطلب الآن واتساب</a>
+  </div>
+
+  <div class="card">
+    <h2>40 جيجا إنترنت</h2>
+    <div class="price">360 جنيه</div>
+    <a class="btn" href="https://wa.me/201148055677">اطلب الآن واتساب</a>
+  </div>
+
+  <div class="card">
+    <h2>50 جيجا إنترنت</h2>
+    <div class="price">450 جنيه</div>
+    <a class="btn" href="https://wa.me/201148055677">اطلب الآن واتساب</a>
+  </div>
+
+  <div class="note">
+    ✔️ أفضل باقة بأقل سعر  
+    <br>
+    ✔️ التفعيل في أسرع وقت
+  </div>
+
+</div>
+
+<div class="footer">
+  © جميع الحقوق محفوظة
+</div>
+
+</body>
+</html>
